@@ -33,17 +33,17 @@
    "screen_status": "COMPLETE",
    "screen_checked_at": "2026-11-17T12:05:45.707265+00:00",
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 26.125,
     "cell_longitude": 91.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    }
@@ -59,10 +59,10 @@
     "api_7d": 2.18
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 24.875,
     "cell_longitude": 92.875
    },
@@ -88,10 +88,10 @@
    },
    "screen_status": "COMPLETE",
    "screen_checked_at": "2026-11-17T21:04:14.377511+00:00",
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    }
@@ -107,17 +107,17 @@
     "api_7d": 0.97
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.125,
     "cell_longitude": 93.125
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -155,17 +155,17 @@
     "api_7d": 0.97
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.125,
     "cell_longitude": 93.125
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -203,17 +203,17 @@
     "api_7d": 1.77
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.875,
     "cell_longitude": 93.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -251,17 +251,17 @@
     "api_7d": 0.77
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.125,
     "cell_longitude": 93.125
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -299,17 +299,17 @@
     "api_7d": 0.33
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.625,
     "cell_longitude": 91.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -347,17 +347,17 @@
     "api_7d": 0.0
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.625,
     "cell_longitude": 90.125
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -395,17 +395,17 @@
     "api_7d": 0.11
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.375,
     "cell_longitude": 91.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -443,17 +443,17 @@
     "api_7d": 0.19
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.375,
     "cell_longitude": 91.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -491,17 +491,17 @@
     "api_7d": 0.04
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.375,
     "cell_longitude": 91.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -539,17 +539,17 @@
     "api_7d": 0.53
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.375,
     "cell_longitude": 88.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -587,17 +587,17 @@
     "api_7d": 0.0
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.125,
     "cell_longitude": 88.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -635,17 +635,17 @@
     "api_7d": 0.0
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.375,
     "cell_longitude": 88.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -683,17 +683,17 @@
     "api_7d": 0.0
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.625,
     "cell_longitude": 88.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -731,17 +731,17 @@
     "api_7d": 0.0
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.625,
     "cell_longitude": 88.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -779,17 +779,17 @@
     "api_7d": 2.28
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.625,
     "cell_longitude": 94.125
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -827,17 +827,17 @@
     "api_7d": 1.05
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 26.375,
     "cell_longitude": 94.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -875,17 +875,17 @@
     "api_7d": 2.28
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.625,
     "cell_longitude": 94.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -923,17 +923,17 @@
     "api_7d": 0.77
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 26.125,
     "cell_longitude": 94.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -971,17 +971,17 @@
     "api_7d": 0.95
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.875,
     "cell_longitude": 94.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1019,17 +1019,17 @@
     "api_7d": 1.02
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 23.625,
     "cell_longitude": 92.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1067,17 +1067,17 @@
     "api_7d": 1.09
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 22.875,
     "cell_longitude": 92.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1115,17 +1115,17 @@
     "api_7d": 0.18
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 23.375,
     "cell_longitude": 93.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1163,17 +1163,17 @@
     "api_7d": 0.6
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 23.375,
     "cell_longitude": 92.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1211,17 +1211,17 @@
     "api_7d": 0.82
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 22.625,
     "cell_longitude": 92.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1259,17 +1259,17 @@
     "api_7d": 0.91
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 24.875,
     "cell_longitude": 93.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1307,17 +1307,17 @@
     "api_7d": 0.88
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.125,
     "cell_longitude": 94.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1355,17 +1355,17 @@
     "api_7d": 1.13
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 24.875,
     "cell_longitude": 93.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1403,17 +1403,17 @@
     "api_7d": 0.98
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 25.375,
     "cell_longitude": 94.125
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1451,17 +1451,17 @@
     "api_7d": 0.88
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 24.375,
     "cell_longitude": 93.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1499,17 +1499,17 @@
     "api_7d": 0.49
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.125,
     "cell_longitude": 93.625
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1547,17 +1547,17 @@
     "api_7d": 0.84
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 28.125,
     "cell_longitude": 95.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1595,17 +1595,17 @@
     "api_7d": 0.14
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.625,
     "cell_longitude": 91.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1643,17 +1643,17 @@
     "api_7d": 0.53
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.375,
     "cell_longitude": 92.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1691,17 +1691,17 @@
     "api_7d": 0.0
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 27.625,
     "cell_longitude": 93.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1739,17 +1739,17 @@
     "api_7d": 4.15
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 28.125,
     "cell_longitude": 96.875
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1787,17 +1787,17 @@
     "api_7d": 0.42
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 23.875,
     "cell_longitude": 91.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1835,17 +1835,17 @@
     "api_7d": 1.38
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 23.875,
     "cell_longitude": 92.375
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1883,28 +1883,28 @@
     "api_7d": 1.87
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 24.375,
     "cell_longitude": 92.125
    },
-   "weatherFallback": false,
+   "weatherFallback": true,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
    "sentinel": {
-    "scene_id": "S2B_46QDM_20261116_0_L2A",
-    "acquired_at": "2026-11-16T04:41:50.861000Z",
+    "scene_id": "S2C_46QDM_20261128_0_L2A",
+    "acquired_at": "2026-11-28T04:31:54.704000Z",
     "mean_slope_deg": 4.52,
     "mean_elevation_m": 26.4,
     "valid_pixels": 16384,
-    "candidate_pixels": 198,
-    "candidate_pct": 1.21,
+    "candidate_pixels": 216,
+    "candidate_pct": 1.32,
     "bounds": [
      [
       24.37418594648246,
@@ -1915,33 +1915,33 @@
       92.18634734918923
      ]
     ],
-    "scene_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_46QDM_20261116_0_L2A"
+    "scene_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_46QDM_20261128_0_L2A"
    },
    "screen_status": "COMPLETE",
-   "screen_checked_at": "2026-11-16T18:40:32.119272+00:00"
+   "screen_checked_at": "2026-12-01T07:04:28.913941+00:00"
   },
   "SN-TPR-DHL-01": {
    "weather": {
-    "last_updated": "2026-11-30T15:00:00+00:00",
-    "soil_moisture": 24.5,
+    "last_updated": "2026-12-01T07:00:00+00:00",
+    "soil_moisture": 23.7,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
-    "rain_7d_prior": 1.4,
-    "api_7d": 0.49
+    "rain_7d_prior": 0.0,
+    "api_7d": 0.0
    },
    "persiann": {
-    "period_start": "2026-11-28T00:00:00+00:00",
+    "period_start": "2026-11-29T00:00:00+00:00",
     "value": 0.0,
     "units": "mm/24h",
-    "file": "ms6s4_d26332.bin.gz",
+    "file": "ms6s4_d26333.bin.gz",
     "cell_latitude": 23.875,
     "cell_longitude": 91.875
    },
    "weatherFallback": false,
    "hem": {
-    "acquired_at": "2026-11-30T14:45:00+00:00",
-    "filename": "3RIMG_30NOV2026_1445_L2B_HEM_V01R00.h5",
+    "acquired_at": "2026-12-01T05:45:00+00:00",
+    "filename": "3RIMG_01DEC2026_0545_L2B_HEM_V01R00.h5",
     "value": 0.0,
     "units": "mm/hr"
    },
@@ -1969,10 +1969,10 @@
    "screen_checked_at": "2026-11-17T02:33:40.687507+00:00"
   }
  },
- "checked_at": "2026-11-30T15:43:02.130260+00:00",
+ "checked_at": "2026-12-01T07:04:28.913941+00:00",
  "status": {
-  "weather": "Weather acquisition checked",
-  "persiann": "41 points sampled for 2026-11-28 UTC",
+  "weather": "Partial or unavailable: ReadTimeout",
+  "persiann": "41 points sampled for 2026-11-29 UTC",
   "hem": "Sampled available raster pixels"
  }
 }
