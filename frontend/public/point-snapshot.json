@@ -2,8 +2,8 @@
  "points": {
   "SN-ASM-GUA-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 47.4,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 47.3,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -50,8 +50,8 @@
   },
   "SN-ASM-SIL-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 41.7,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 41.5,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -98,8 +98,8 @@
   },
   "SN-ASM-DH-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 39.4,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 39.9,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -146,8 +146,8 @@
   },
   "SN-ASM-HAF-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 39.4,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 39.9,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -194,8 +194,8 @@
   },
   "SN-ASM-KA-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 41.0,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 40.5,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -242,8 +242,8 @@
   },
   "SN-ASM-RRL-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 30.1,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 29.8,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -290,13 +290,13 @@
   },
   "SN-MEG-SHI-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 41.6,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 41.3,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
     "rain_7d_prior": 0.1,
-    "api_7d": 0.06
+    "api_7d": 0.05
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -338,8 +338,8 @@
   },
   "SN-MEG-TUR-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 44.8,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 45.7,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -362,13 +362,13 @@
     "units": "mm/hr"
    },
    "sentinel": {
-    "scene_id": "S2B_45RZJ_20261219_0_L2A",
-    "acquired_at": "2026-12-19T04:51:25.277000Z",
+    "scene_id": "S2A_45RZJ_20270102_0_L2A",
+    "acquired_at": "2027-01-02T04:41:26.213000Z",
     "mean_slope_deg": 14.39,
     "mean_elevation_m": 364.7,
     "valid_pixels": 16384,
-    "candidate_pixels": 49,
-    "candidate_pct": 0.3,
+    "candidate_pixels": 111,
+    "candidate_pct": 0.68,
     "bounds": [
      [
       25.50810648629865,
@@ -379,20 +379,20 @@
       90.22649427934559
      ]
     ],
-    "scene_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_45RZJ_20261219_0_L2A"
+    "scene_url": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_45RZJ_20270102_0_L2A"
    },
    "screen_status": "COMPLETE",
-   "screen_checked_at": "2026-12-22T03:58:38.055235+00:00"
+   "screen_checked_at": "2027-01-02T15:29:12.391394+00:00"
   },
   "SN-MEG-CHE-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 40.7,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 44.3,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
-    "rain_72h_prior": 0.7,
+    "rain_72h_prior": 0.0,
     "rain_7d_prior": 0.8,
-    "api_7d": 0.55
+    "api_7d": 0.47
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -434,8 +434,8 @@
   },
   "SN-MEG-MAW-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 40.9,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 41.9,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -482,8 +482,8 @@
   },
   "SN-MEG-EKH-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 38.7,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 39.6,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -530,13 +530,13 @@
   },
   "SN-SKM-GAN-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 37.0,
-    "rain_24h_obs": 0.9,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 39.0,
+    "rain_24h_obs": 0.5,
     "rain_48h_prior": 0.9,
     "rain_72h_prior": 0.9,
     "rain_7d_prior": 0.9,
-    "api_7d": 0.9
+    "api_7d": 0.84
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -578,8 +578,8 @@
   },
   "SN-SKM-NAM-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 33.2,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 34.6,
     "rain_24h_obs": 0.2,
     "rain_48h_prior": 0.2,
     "rain_72h_prior": 0.2,
@@ -626,13 +626,13 @@
   },
   "SN-SKM-MAN-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 37.6,
-    "rain_24h_obs": 2.5,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 39.0,
+    "rain_24h_obs": 1.3,
     "rain_48h_prior": 2.5,
     "rain_72h_prior": 2.5,
     "rain_7d_prior": 7.3,
-    "api_7d": 5.08
+    "api_7d": 4.63
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -674,13 +674,13 @@
   },
   "SN-SKM-DZO-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 38.9,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 39.8,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
     "rain_7d_prior": 28.7,
-    "api_7d": 14.79
+    "api_7d": 13.25
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -722,13 +722,13 @@
   },
   "SN-SKM-CHU-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 35.5,
-    "rain_24h_obs": 0.7,
-    "rain_48h_prior": 0.8,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 36.1,
+    "rain_24h_obs": 0.0,
+    "rain_48h_prior": 0.7,
     "rain_72h_prior": 0.8,
     "rain_7d_prior": 2.6,
-    "api_7d": 1.73
+    "api_7d": 1.5
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -770,13 +770,13 @@
   },
   "SN-NGL-KOH-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 44.0,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 45.0,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
-    "rain_72h_prior": 0.4,
+    "rain_72h_prior": 0.0,
     "rain_7d_prior": 0.4,
-    "api_7d": 0.28
+    "api_7d": 0.24
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -818,13 +818,13 @@
   },
   "SN-NGL-MOK-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 44.0,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 45.3,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
-    "rain_72h_prior": 0.1,
+    "rain_72h_prior": 0.0,
     "rain_7d_prior": 0.3,
-    "api_7d": 0.19
+    "api_7d": 0.18
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -866,8 +866,8 @@
   },
   "SN-NGL-PHE-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 42.4,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 43.3,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -914,7 +914,7 @@
   },
   "SN-NGL-WOK-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
+    "last_updated": "2027-01-02T15:00:00+00:00",
     "soil_moisture": 40.8,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
@@ -962,8 +962,8 @@
   },
   "SN-NGL-KIP-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 35.6,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 35.3,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1010,8 +1010,8 @@
   },
   "SN-MZR-AIZ-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 15.6,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 15.4,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1058,8 +1058,8 @@
   },
   "SN-MZR-LUN-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 27.0,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 26.8,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1106,8 +1106,8 @@
   },
   "SN-MZR-CHA-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 18.0,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 17.8,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1154,8 +1154,8 @@
   },
   "SN-MZR-SER-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 27.8,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 27.5,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1202,8 +1202,8 @@
   },
   "SN-MZR-LAW-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 17.0,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 16.8,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1250,8 +1250,8 @@
   },
   "SN-MNP-IMP-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 40.5,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 41.8,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1298,8 +1298,8 @@
   },
   "SN-MNP-UKH-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 34.8,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 34.6,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1346,8 +1346,8 @@
   },
   "SN-MNP-TAM-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 24.6,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 26.7,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1394,8 +1394,8 @@
   },
   "SN-MNP-SEN-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 33.8,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 34.5,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1442,7 +1442,7 @@
   },
   "SN-MNP-CHU-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
+    "last_updated": "2027-01-02T15:00:00+00:00",
     "soil_moisture": 38.6,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
@@ -1490,13 +1490,13 @@
   },
   "SN-ARN-ITA-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 36.5,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 35.5,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
-    "rain_72h_prior": 0.1,
+    "rain_72h_prior": 0.0,
     "rain_7d_prior": 0.4,
-    "api_7d": 0.25
+    "api_7d": 0.24
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -1538,8 +1538,8 @@
   },
   "SN-ARN-PAS-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 45.8,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 45.3,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1586,13 +1586,13 @@
   },
   "SN-ARN-TAW-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 35.7,
-    "rain_24h_obs": 1.3,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 35.3,
+    "rain_24h_obs": 0.3,
     "rain_48h_prior": 1.4,
     "rain_72h_prior": 1.4,
     "rain_7d_prior": 2.7,
-    "api_7d": 2.15
+    "api_7d": 1.89
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -1634,13 +1634,13 @@
   },
   "SN-ARN-BOM-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 32.9,
-    "rain_24h_obs": 2.2,
-    "rain_48h_prior": 3.4,
-    "rain_72h_prior": 5.8,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 32.0,
+    "rain_24h_obs": 0.1,
+    "rain_48h_prior": 3.1,
+    "rain_72h_prior": 5.1,
     "rain_7d_prior": 6.4,
-    "api_7d": 5.23
+    "api_7d": 4.74
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -1682,13 +1682,13 @@
   },
   "SN-ARN-ZIR-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 32.2,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 31.7,
     "rain_24h_obs": 0.0,
-    "rain_48h_prior": 0.3,
-    "rain_72h_prior": 1.0,
+    "rain_48h_prior": 0.0,
+    "rain_72h_prior": 0.8,
     "rain_7d_prior": 1.0,
-    "api_7d": 0.75
+    "api_7d": 0.68
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -1730,13 +1730,13 @@
   },
   "SN-ARN-ANJ-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 39.9,
-    "rain_24h_obs": 0.2,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 40.0,
+    "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.3,
     "rain_72h_prior": 0.3,
     "rain_7d_prior": 0.8,
-    "api_7d": 0.58
+    "api_7d": 0.55
    },
    "persiann": {
     "period_start": "2026-12-31T00:00:00+00:00",
@@ -1778,8 +1778,8 @@
   },
   "SN-TPR-AGA-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 38.7,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 38.3,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1826,8 +1826,8 @@
   },
   "SN-TPR-JAM-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 25.0,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 24.7,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1874,8 +1874,8 @@
   },
   "SN-TPR-DHA-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 32.1,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 31.8,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1922,8 +1922,8 @@
   },
   "SN-TPR-DHL-01": {
    "weather": {
-    "last_updated": "2027-01-02T07:00:00+00:00",
-    "soil_moisture": 24.6,
+    "last_updated": "2027-01-02T15:00:00+00:00",
+    "soil_moisture": 24.9,
     "rain_24h_obs": 0.0,
     "rain_48h_prior": 0.0,
     "rain_72h_prior": 0.0,
@@ -1969,10 +1969,10 @@
    "screen_checked_at": "2026-12-31T06:48:39.852382+00:00"
   }
  },
- "checked_at": "2027-01-02T07:54:49.770573+00:00",
+ "checked_at": "2027-01-02T15:29:12.391394+00:00",
  "status": {
   "weather": "Weather acquisition checked",
-  "persiann": "41 points sampled for 2026-12-31 UTC",
+  "persiann": "Latest published day already stored",
   "hem": "Raster acquisition failed: HTTPError"
  }
 }
